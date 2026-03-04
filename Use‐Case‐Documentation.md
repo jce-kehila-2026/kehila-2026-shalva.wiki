@@ -102,7 +102,8 @@ A new volunteer (Applicant that passed the interview) submits personal details a
 - Applicant (נרשם)
 
 **Preconditions:**  
-- The user accesses the centralized registration website.
+- The Applicant accesses the link for the registration website.
+- The Applicant that passed the interview.
 
 **Basic Flow:**  
 1. The user uses the link to the Registration site.  
