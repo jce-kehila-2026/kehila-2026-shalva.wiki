@@ -7,9 +7,9 @@
 
 ---
 
-### Use Case 1: Manage Events and Shared Calendar
+### Use Case 1: Manage Events
 
-**Name:** Manage Events and Shared Calendar  
+**Name:** Manage Events
 
 **Brief Description:**  
 Allows the manager to create, update, or cancel events, activities, and staff birthdays in a centralized shared calendar.
@@ -34,19 +34,19 @@ Allows the manager to create, update, or cancel events, activities, and staff bi
 
 ---
 
-### Use Case 2: Assign Volunteers to Shifts
+### Use Case 2: Manage Volunteers
 
-**Name:** Assign Volunteers to Shifts  
+**Name:** Manage Volunteers 
 
 **Brief Description:**  
-Matching registered volunteers to specific shifts or events based on their availability.
+Matching registered volunteers to specific groups or events based on their availability.
 
 **Actors:**  
 - Manager
 
 **Preconditions:**  
-- Events exist in the calendar.  
-- Volunteers are registered in the system database.
+- Events exist in the calendar or the group exists in the database.  
+- Volunteers are registered in the database.
 
 **Basic Flow:**  
 1. The Manager navigates to the **Assignments (שיבוצים)** section.  
