@@ -1,7 +1,7 @@
 
 # Use-Case Templates
 
-[document.pdf](https://github.com/user-attachments/files/25746706/document.pdf)
+<img width="1164" height="779" alt="image" src="https://github.com/user-attachments/assets/1ae7ba38-1e52-4864-82c1-4132a9f07cd9" />
 
 ## User Use Cases
 
