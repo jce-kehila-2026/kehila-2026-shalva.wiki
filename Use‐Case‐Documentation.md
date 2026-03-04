@@ -1,7 +1,7 @@
 
 # Use-Case Templates
 
-## Global Use Case: ......
+
 ## User Use Cases
 
 ---
