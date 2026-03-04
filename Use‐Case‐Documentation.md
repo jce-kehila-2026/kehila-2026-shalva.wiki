@@ -2,7 +2,58 @@
 
 
 ## Use-Case UML
-<img width="826" height="676" alt="Screenshot 2026-02-01 155753" src="https://github.com/user-attachments/assets/bb4b8438-a94b-499b-8c66-8aa69e232076" />
+# Use Case Diagram - Organization and Attendance System
+
+This document presents the Use Case Diagram for the "Organization and Attendance System," defining the core functionality of the system and its interactions with various users.
+
+## 🗺️ System Diagram
+
+```plantuml
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+skinparam usecase {
+  BackgroundColor Lightcyan
+  BorderColor DarkSlateGray
+  ArrowColor Black
+}
+
+actor "Admin" as Admin
+actor "Instructor" as Guide
+actor "Applicant" as Applicant
+
+rectangle "Organization and Attendance System" {
+  
+  usecase "Manage Data" as UC1
+  note right of UC1 : Approvals\nReports\nAttendance\nPlacements\nCalendar
+  usecase "Manage Instructors" as UC2
+  usecase "Manage Events" as UC3
+  usecase "Manage Volunteers" as UC4
+  usecase "Manage Applicants" as UC5
+  usecase "Export Reports" as UC6
+  
+  usecase "Manage Group Attendance" as UC7
+  
+  usecase "Register as Volunteer" as UC8
+  usecase "Upload Forms" as UC9
+  usecase "Register for Interview" as UC10
+  
+  Admin -- UC1
+  Admin -- UC2
+  Admin -- UC3
+  Admin -- UC4
+  Admin -- UC5
+  Admin -- UC6
+  
+  Guide -- UC7
+  
+  Applicant -- UC8
+  
+  ' Includes and Extends
+  UC8 ..> UC9 : <<include>>
+  UC10 ..> UC8 : <<extend>>
+}
+@enduml
 # Use-Case Templates
 
 ## Global Use Case: ......
