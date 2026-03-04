@@ -118,12 +118,12 @@ A new volunteer (Applicant that passed the interview) submits personal details a
 
 ---
 
-### Use Case 5: Generate Activity and Attendance Reports
+### Use Case 5: Export Reports
 
-**Name:** Generate Activity and Attendance Reports  
+**Name:** Export Reports 
 
 **Brief Description:**  
-The Manager generates detailed reports on assignments, attendance history, and overall activity.
+The Manager exports detailed reports on assignments, attendance history, and overall activity.
 
 **Actors:**  
 - Manager
