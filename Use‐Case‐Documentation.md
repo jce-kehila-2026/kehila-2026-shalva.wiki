@@ -30,7 +30,7 @@ Allows the manager to create, update, or cancel events, activities, and staff bi
 - Invalid or missing event details → the system prompts the Manager to correct the input.
 
 **Postconditions:**  
-- The event is visible to all authorized users, preventing missed activities.
+- The event is visible to all authorized users.
 
 ---
 
