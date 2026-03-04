@@ -91,21 +91,21 @@ The Guide records attendance of group members and volunteers during an event usi
 
 ---
 
-### Use Case 4: System Registration
+### Use Case 4: Register as Volunteer
 
-**Name:** System Registration  
+**Name:** Register as Volunteer
 
 **Brief Description:**  
-A new volunteer submits personal details and availability to join the organization’s database.
+A new volunteer (Applicant that passed the interview) submits personal details and availability to join the organization.
 
 **Actors:**  
-- Registered User (נרשם)
+- Applicant (נרשם)
 
 **Preconditions:**  
 - The user accesses the centralized registration website.
 
 **Basic Flow:**  
-1. The user selects **Registration (הרשמה)**.  
+1. The user uses the link to the Registration site.  
 2. The user enters personal details, contact information, and availability.  
 3. The system validates the information.  
 4. The system creates a new volunteer profile.
