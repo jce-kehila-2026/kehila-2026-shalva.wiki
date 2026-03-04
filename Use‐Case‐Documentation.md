@@ -49,7 +49,7 @@ Matching registered volunteers to specific groups or events based on their avail
 - Volunteers are registered in the database.
 
 **Basic Flow:**  
-1. The Manager navigates to the **Assignments (שיבוצים)** section.  
+1. The Manager navigates to the **Assignments ** section.  
 2. The system displays scheduled events and available volunteers.  
 3. The Manager selects a volunteer and assigns them to a specific shift.  
 4. The system records the assignment and updates the volunteer’s personal schedule.
@@ -70,7 +70,7 @@ Matching registered volunteers to specific groups or events based on their avail
 The Guide records attendance of group members and volunteers during an event using a mobile device.
 
 **Actors:**  
-- Guide (מדריך)
+- Guide 
 
 **Preconditions:**  
 - The Guide is logged into the system.  
@@ -99,7 +99,7 @@ The Guide records attendance of group members and volunteers during an event usi
 A new volunteer (Applicant that passed the interview) submits personal details and availability to join the organization.
 
 **Actors:**  
-- Applicant (נרשם)
+- Applicant 
 
 **Preconditions:**  
 - The Applicant accesses the link for the registration website.
