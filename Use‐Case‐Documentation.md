@@ -1,6 +1,7 @@
 
 # Use-Case Templates
-<img width="931" height="656" alt="image" src="https://github.com/user-attachments/assets/b41d63bd-de1a-4f55-b57c-acc587930c4f" />
+<img width="850" height="745" alt="uml" src="https://github.com/user-attachments/assets/fd37d7c0-92a1-4367-8a43-13f06707098e" />
+
 
 
 ## User Use Cases
