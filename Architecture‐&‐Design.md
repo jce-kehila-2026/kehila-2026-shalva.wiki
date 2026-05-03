@@ -14,7 +14,8 @@
 <br>
 
 # Data Layer
-<img width="1600" height="474" alt="data" src="https://github.com/user-attachments/assets/b3260df6-96f3-49e4-8a15-4a8dd065beeb" />
+<img width="1600" height="900" alt="data pixed" src="https://github.com/user-attachments/assets/0fde226c-fdc8-46d4-b4d0-aa50c84cf82d" />
+
 
 The Data Layer stores and retrieves all system data and manages media uploads.
 
