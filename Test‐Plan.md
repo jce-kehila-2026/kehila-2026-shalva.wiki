@@ -2,7 +2,7 @@
 
 | Test ID | Test description | Pre-Condition | Test Steps | Test Data | Expected Results | Actual Results | Pass / Fail |
 |---------|------------------|----------------|-------------|------------|------------------|----------------|-------------|
-| TC-01 | Name Field Validation | User is on the registration page | 1. Enter invalid characters or numbers into name fields.<br>2. Submit the form. | Invalid name input | System displays an error message and blocks registration. | - | - |
+| TC-01 | Name Field Validation in registration | User is on the registration page | 1. Enter invalid characters or numbers into name fields.<br>2. Submit the form. | Invalid name input | System displays an error message and blocks registration. | - | - |
 | TC-02 | User Login | User is a registered member | 1. Navigate to the login page.<br>2. Enter valid username and password.<br>3. Click "Login". | Valid credentials | User is authenticated successfully and redirected to the dashboard. | - | - |
 | TC-03 | Date of Birth Validation | User is on the registration/profile page | 1. Enter an invalid date or incorrect format.<br>2. Attempt to save. | Invalid birth date | System displays validation error and prevents saving invalid date. | - | - |
 | TC-04 | Admin Assigns Guide to Group | Admin is logged in and groups exist | 1. Open Group Management Screen.<br>2. Select a group.<br>3. Assign a guide.<br>4. Save changes. | Existing guide and group | Guide is assigned successfully and only one guide exists per group. | - | - |
